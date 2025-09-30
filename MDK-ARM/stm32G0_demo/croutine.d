@@ -1,0 +1,14 @@
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+stm32g0_demo\croutine.o: C:\Users\Administrator\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stddef.h
+stm32g0_demo\croutine.o: C:\Users\Administrator\AppData\Local\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+stm32g0_demo\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM0/portmacro.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+stm32g0_demo\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
